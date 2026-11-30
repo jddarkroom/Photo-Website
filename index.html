@@ -17,12 +17,12 @@
       padding: 4rem 2rem 2rem;
       text-align: center;
     }
-    header h1 { font-size: 3rem; font-weight: 500; }
-    header p { color: #777; font-size: 0.95rem; margin-top: 0.5rem; }
+    header h1 { font-size: 4rem; font-weight: 500; }
+    header p { color: #777; font-size: 2rem; margin-top: 0.5rem; }
 
     nav {
       margin-top: 1.5rem;
-      font-size: 0.9rem;
+      font-size: 1.15rem;
     }
     nav a {
       margin: 0 1rem;
@@ -30,6 +30,52 @@
       text-decoration: none;
     }
     nav a:hover { color: #111; }
+
+    /* Projects dropdown */
+    .nav-dropdown {
+      display: inline-block;
+      position: relative;
+      margin: 0 1rem;
+    }
+
+    .nav-dropdown > a {
+      display: inline-block;
+      margin: 0;
+      padding: 0.4rem 0;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      min-width: 220px;
+      padding: 0.5rem 0;
+      background: #fff;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+      border-radius: 4px;
+      z-index: 100;
+      text-align: left;
+    }
+
+    .dropdown-menu a {
+      display: block;
+      margin: 0;
+      padding: 0.65rem 1rem;
+      white-space: nowrap;
+      color: #777;
+    }
+
+    .dropdown-menu a:hover {
+      color: #111;
+      background: #f7f7f7;
+    }
+
+    .nav-dropdown:hover .dropdown-menu,
+    .nav-dropdown:focus-within .dropdown-menu {
+      display: block;
+    }
 
     section {
       padding: 4rem 2rem;
@@ -168,7 +214,13 @@
   <p>Photographer</p>
   <nav>
     <a href="index.html#gallery">Work</a>
-  	<a href="zine.html">Zine</a>
+    <div class="nav-dropdown">
+      <a href="#" aria-haspopup="true">Projects ▾</a>
+      <div class="dropdown-menu">
+        <a href="MypjV1.html">My Photographic Journey Vol.1</a>
+        <a href="MypjV2.html">My Photographic Journey Vol.2</a>
+      </div>
+    </div>
     <a href="about.html">About</a>
     <a href="index.html#contact">Contact</a>
 </nav>
